@@ -11,47 +11,17 @@ public:
         
         ll res = f(positions, revenue, gap, boost, i + 1, d, p);
         
-        int lo = i + 1;
-        int hi = n-1;
-        while(lo <= hi) {
-            int mid = lo + (hi - lo)/2;
-            if(positions[mid] - positions[i] < gap) {
-                lo = mid + 1;
-            }
-            else {
-                hi = mid - 1;
-            }
-        }
+        int idx = lower_bound(positions.begin() + i + 1, positions.end(), positions[i] + gap) - positions.begin();
 
-        res = max(res, (ll)revenue[i] + f(positions, revenue, gap, boost, lo, d, 0));
+        res = max(res, (ll)revenue[i] + f(positions, revenue, gap, boost, idx, d, 0));
 
-        lo = i + 1;
-        hi = n-1;
-        while(lo <= hi) {
-            int mid = lo + (hi - lo)/2;
-            if(positions[mid] - positions[i] < 2 * gap) {
-                lo = mid + 1;
-            }
-            else {
-                hi = mid - 1;
-            }
-        }
+        idx = lower_bound(positions.begin() + i + 1, positions.end(), positions[i] + 2 * gap) - positions.begin();
 
-        res = max(res, (ll)revenue[i] + f(positions, revenue, gap, boost, lo, d, 1));
+        res = max(res, (ll)revenue[i] + f(positions, revenue, gap, boost, idx, d, 1));
 
         if(d == 0 && p == 1) {
-            lo = i + 1;
-            hi = n-1;
-            while(lo <= hi) {
-                int mid = lo + (hi - lo)/2;
-                if(positions[mid] - positions[i] < 2 * gap) {
-                    lo = mid + 1;
-                }
-                else {
-                    hi = mid - 1;
-                }
-            }
-            res = max(res, (ll)boost * (ll)revenue[i] + f(positions, revenue, gap, boost, lo, 1, 0));
+            idx = lower_bound(positions.begin() + i + 1, positions.end(), positions[i] + 2 * gap) - positions.begin();
+            res = max(res, (ll)boost * (ll)revenue[i] + f(positions, revenue, gap, boost, idx, 1, 0));
         }
 
         return dp[i][d][p] = res;
