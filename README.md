@@ -39,6 +39,7 @@
 | [0005-longest-palindromic-substring](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/0005-longest-palindromic-substring) |
 | [0022-generate-parentheses](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/0032-longest-valid-parentheses) |
+| [0055-jump-game](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/0055-jump-game) |
 | [0072-edit-distance](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/0072-edit-distance) |
 | [0198-house-robber](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/0213-house-robber-ii) |
@@ -61,6 +62,7 @@
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/0004-median-of-two-sorted-arrays) |
+| [0055-jump-game](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/0055-jump-game) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0198-house-robber](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/0198-house-robber) |
@@ -134,6 +136,7 @@
 ## Greedy
 |  |
 | ------- |
+| [0055-jump-game](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/0055-jump-game) |
 | [0678-valid-parenthesis-string](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/0678-valid-parenthesis-string) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/2333-minimum-sum-of-squared-difference) |
