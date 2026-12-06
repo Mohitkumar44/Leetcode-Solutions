@@ -183,6 +183,7 @@
 ## Hash Table
 |  |
 | ------- |
+| [0133-clone-graph](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/0133-clone-graph) |
 | [0264-ugly-number-ii](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/0264-ugly-number-ii) |
 | [0290-word-pattern](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/0290-word-pattern) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
@@ -257,16 +258,19 @@
 ## Depth-First Search
 |  |
 | ------- |
+| [0133-clone-graph](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/0133-clone-graph) |
 | [0733-flood-fill](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/0733-flood-fill) |
 | [0841-keys-and-rooms](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/0841-keys-and-rooms) |
 ## Breadth-First Search
 |  |
 | ------- |
+| [0133-clone-graph](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/0133-clone-graph) |
 | [0733-flood-fill](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/0733-flood-fill) |
 | [0841-keys-and-rooms](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/0841-keys-and-rooms) |
 ## Graph Theory
 |  |
 | ------- |
+| [0133-clone-graph](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/0133-clone-graph) |
 | [0841-keys-and-rooms](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/0841-keys-and-rooms) |
 | [1791-find-center-of-star-graph](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
