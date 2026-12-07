@@ -71,6 +71,7 @@
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0733-flood-fill](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/0733-flood-fill) |
 | [0741-cherry-pickup](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/0741-cherry-pickup) |
+| [1034-coloring-a-border](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/1034-coloring-a-border) |
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/1352-product-of-the-last-k-numbers) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/1385-find-the-distance-value-between-two-arrays) |
@@ -213,6 +214,7 @@
 | ------- |
 | [0733-flood-fill](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/0733-flood-fill) |
 | [0741-cherry-pickup](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/0741-cherry-pickup) |
+| [1034-coloring-a-border](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/1034-coloring-a-border) |
 | [3665-twisted-mirror-path-count](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/3665-twisted-mirror-path-count) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/3882-minimum-xor-path-in-a-grid) |
 ## Sliding Window
@@ -261,12 +263,14 @@
 | [0133-clone-graph](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/0133-clone-graph) |
 | [0733-flood-fill](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/0733-flood-fill) |
 | [0841-keys-and-rooms](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/0841-keys-and-rooms) |
+| [1034-coloring-a-border](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/1034-coloring-a-border) |
 ## Breadth-First Search
 |  |
 | ------- |
 | [0133-clone-graph](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/0133-clone-graph) |
 | [0733-flood-fill](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/0733-flood-fill) |
 | [0841-keys-and-rooms](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/0841-keys-and-rooms) |
+| [1034-coloring-a-border](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/1034-coloring-a-border) |
 ## Graph Theory
 |  |
 | ------- |
