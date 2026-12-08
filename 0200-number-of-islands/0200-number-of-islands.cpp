@@ -1,37 +1,54 @@
 class Solution {
 public:
-    vector<vector<int>> visited;
-    int m, n;
-    
-    void traverse(vector<vector<char>>& grid, int i, int j) {
-        if(i < 0 || j < 0 || i >= m || j >= n) return;
-        if(grid[i][j] == '0') return;
-        if(visited[i][j] == 1) return;
-        visited[i][j] = 1;
-        traverse(grid, i+1, j);
-        traverse(grid, i, j+1);
-        traverse(grid, i-1, j);
-        traverse(grid, i, j-1);
-    }
-    
     int numIslands(vector<vector<char>>& grid) {
-        m = grid.size();
-        n = grid[0].size();
+        int m = grid.size();
+        int n = grid[0].size();
 
-        visited.resize(m, vector<int> (n, 0));
-
-        int cnt = 0;
+        int cnt = 0; // no of islands.
 
         for(int i = 0; i < m; i++) {
             for(int j = 0; j < n; j++) {
-                if(grid[i][j] == '1' && visited[i][j] == 0) {
-                    traverse(grid, i, j);
+                if(grid[i][j] == '1') {
+                    // bfs
+                    queue<pair<int, int>> q;
+                    q.push({i, j});
                     cnt++;
+                    while(q.size()) {
+                        auto curr = q.front();
+                        q.pop();
+                        int r = curr.first;
+                        int c = curr.second;
+
+                        grid[i][j] = '2';
+
+                        // check up
+                        if(r-1 >= 0 && grid[r-1][c] == '1') {
+                            q.push({r-1, c});
+                            grid[r-1][c] = '2';
+                        }
+
+                        // check down
+                        if(r+1 < m && grid[r+1][c] == '1') {
+                            q.push({r+1, c});
+                            grid[r+1][c] = '2';
+                        }
+
+                        // check right
+                        if(c+1 < n && grid[r][c+1] == '1') {
+                            q.push({r, c+1});
+                            grid[r][c+1] = '2';
+                        }
+
+                        // check left
+                        if(c-1 >= 0 && grid[r][c-1] == '1') {
+                            q.push({r, c-1});
+                            grid[r][c-1] = '2';
+                        }
+
+                    }
                 }
             }
         }
-
         return cnt;
-
     }
 };
