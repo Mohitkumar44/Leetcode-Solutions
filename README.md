@@ -45,6 +45,7 @@
 | [0213-house-robber-ii](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/0213-house-robber-ii) |
 | [0264-ugly-number-ii](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/0264-ugly-number-ii) |
 | [0516-longest-palindromic-subsequence](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/0516-longest-palindromic-subsequence) |
+| [0542-01-matrix](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/0542-01-matrix) |
 | [0647-palindromic-substrings](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/0647-palindromic-substrings) |
 | [0678-valid-parenthesis-string](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/0678-valid-parenthesis-string) |
 | [0741-cherry-pickup](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/0741-cherry-pickup) |
@@ -71,6 +72,7 @@
 | [0417-pacific-atlantic-water-flow](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/0417-pacific-atlantic-water-flow) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [0542-01-matrix](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/0542-01-matrix) |
 | [0733-flood-fill](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/0733-flood-fill) |
 | [0741-cherry-pickup](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/0741-cherry-pickup) |
 | [0994-rotting-oranges](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/0994-rotting-oranges) |
@@ -219,6 +221,7 @@
 | ------- |
 | [0200-number-of-islands](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/0200-number-of-islands) |
 | [0417-pacific-atlantic-water-flow](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/0417-pacific-atlantic-water-flow) |
+| [0542-01-matrix](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/0542-01-matrix) |
 | [0733-flood-fill](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/0733-flood-fill) |
 | [0741-cherry-pickup](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/0741-cherry-pickup) |
 | [0994-rotting-oranges](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/0994-rotting-oranges) |
@@ -281,6 +284,7 @@
 | [0133-clone-graph](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/0133-clone-graph) |
 | [0200-number-of-islands](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/0200-number-of-islands) |
 | [0417-pacific-atlantic-water-flow](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/0417-pacific-atlantic-water-flow) |
+| [0542-01-matrix](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/0542-01-matrix) |
 | [0733-flood-fill](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/0733-flood-fill) |
 | [0841-keys-and-rooms](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/0841-keys-and-rooms) |
 | [0994-rotting-oranges](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/0994-rotting-oranges) |
