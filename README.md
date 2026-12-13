@@ -9,6 +9,7 @@
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0647-palindromic-substrings](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/0647-palindromic-substrings) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/1385-find-the-distance-value-between-two-arrays) |
+| [3983-subsequence-after-one-replacement](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/3983-subsequence-after-one-replacement) |
 ## String
 |  |
 | ------- |
@@ -33,6 +34,7 @@
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [3556-sum-of-largest-prime-substrings](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/3556-sum-of-largest-prime-substrings) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/3863-minimum-operations-to-sort-a-string) |
+| [3983-subsequence-after-one-replacement](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/3983-subsequence-after-one-replacement) |
 ## Dynamic Programming
 |  |
 | ------- |
