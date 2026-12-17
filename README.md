@@ -22,6 +22,7 @@
 | [0516-longest-palindromic-subsequence](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/0516-longest-palindromic-subsequence) |
 | [0647-palindromic-substrings](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/0647-palindromic-substrings) |
 | [0678-valid-parenthesis-string](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/0678-valid-parenthesis-string) |
+| [0848-shifting-letters](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/0848-shifting-letters) |
 | [0856-score-of-parentheses](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/0856-score-of-parentheses) |
 | [1021-remove-outermost-parentheses](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/1021-remove-outermost-parentheses) |
 | [1092-shortest-common-supersequence](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/1092-shortest-common-supersequence) |
@@ -79,6 +80,7 @@
 | [0542-01-matrix](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/0542-01-matrix) |
 | [0733-flood-fill](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/0733-flood-fill) |
 | [0741-cherry-pickup](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/0741-cherry-pickup) |
+| [0848-shifting-letters](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/0848-shifting-letters) |
 | [0994-rotting-oranges](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/0994-rotting-oranges) |
 | [1034-coloring-a-border](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/1034-coloring-a-border) |
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
@@ -249,6 +251,7 @@
 ## Prefix Sum
 |  |
 | ------- |
+| [0848-shifting-letters](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/0848-shifting-letters) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/1352-product-of-the-last-k-numbers) |
 | [2680-maximum-or](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/2680-maximum-or) |
 | [3364-minimum-positive-sum-subarray](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/3364-minimum-positive-sum-subarray) |
