@@ -30,6 +30,7 @@
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
+| [1769-minimum-number-of-operations-to-move-all-balls-to-each-box](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/1769-minimum-number-of-operations-to-move-all-balls-to-each-box) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2409-count-days-spent-together](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/2409-count-days-spent-together) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
@@ -86,6 +87,7 @@
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/1352-product-of-the-last-k-numbers) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/1385-find-the-distance-value-between-two-arrays) |
+| [1769-minimum-number-of-operations-to-move-all-balls-to-each-box](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/1769-minimum-number-of-operations-to-move-all-balls-to-each-box) |
 | [1992-find-all-groups-of-farmland](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/1992-find-all-groups-of-farmland) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2295-replace-elements-in-an-array](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/2295-replace-elements-in-an-array) |
@@ -253,6 +255,7 @@
 | ------- |
 | [0848-shifting-letters](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/0848-shifting-letters) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/1352-product-of-the-last-k-numbers) |
+| [1769-minimum-number-of-operations-to-move-all-balls-to-each-box](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/1769-minimum-number-of-operations-to-move-all-balls-to-each-box) |
 | [2680-maximum-or](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/2680-maximum-or) |
 | [3364-minimum-positive-sum-subarray](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/3364-minimum-positive-sum-subarray) |
 ## Rolling Hash
