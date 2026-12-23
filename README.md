@@ -88,6 +88,7 @@
 | [1352-product-of-the-last-k-numbers](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/1352-product-of-the-last-k-numbers) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1769-minimum-number-of-operations-to-move-all-balls-to-each-box](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/1769-minimum-number-of-operations-to-move-all-balls-to-each-box) |
+| [1828-queries-on-number-of-points-inside-a-circle](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/1828-queries-on-number-of-points-inside-a-circle) |
 | [1992-find-all-groups-of-farmland](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/1992-find-all-groups-of-farmland) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2104-sum-of-subarray-ranges](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/2104-sum-of-subarray-ranges) |
@@ -193,6 +194,7 @@
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/1352-product-of-the-last-k-numbers) |
+| [1828-queries-on-number-of-points-inside-a-circle](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/1828-queries-on-number-of-points-inside-a-circle) |
 | [2409-count-days-spent-together](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/2409-count-days-spent-together) |
 | [3360-stone-removal-game](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/3360-stone-removal-game) |
 | [3556-sum-of-largest-prime-substrings](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/3556-sum-of-largest-prime-substrings) |
@@ -335,4 +337,8 @@
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/0207-course-schedule) |
+## Geometry
+|  |
+| ------- |
+| [1828-queries-on-number-of-points-inside-a-circle](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/1828-queries-on-number-of-points-inside-a-circle) |
 <!---LeetCode Topics End-->
