@@ -80,6 +80,7 @@
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0542-01-matrix](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/0542-01-matrix) |
 | [0733-flood-fill](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/0733-flood-fill) |
+| [0739-daily-temperatures](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/0739-daily-temperatures) |
 | [0741-cherry-pickup](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/0741-cherry-pickup) |
 | [0848-shifting-letters](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/0848-shifting-letters) |
 | [0994-rotting-oranges](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/0994-rotting-oranges) |
@@ -132,6 +133,7 @@
 | [0020-valid-parentheses](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/0020-valid-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/0032-longest-valid-parentheses) |
 | [0678-valid-parenthesis-string](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/0678-valid-parenthesis-string) |
+| [0739-daily-temperatures](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/0739-daily-temperatures) |
 | [0856-score-of-parentheses](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/0856-score-of-parentheses) |
 | [1021-remove-outermost-parentheses](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/1021-remove-outermost-parentheses) |
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/1111-maximum-nesting-depth-of-two-valid-parentheses-strings) |
@@ -328,6 +330,7 @@
 ## Monotonic Stack
 |  |
 | ------- |
+| [0739-daily-temperatures](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/0739-daily-temperatures) |
 | [2104-sum-of-subarray-ranges](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/2104-sum-of-subarray-ranges) |
 ## Topological Sort
 |  |
