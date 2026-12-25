@@ -193,6 +193,7 @@
 |  |
 | ------- |
 | [0264-ugly-number-ii](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/0264-ugly-number-ii) |
+| [0319-bulb-switcher](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/0319-bulb-switcher) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/1352-product-of-the-last-k-numbers) |
@@ -344,4 +345,8 @@
 |  |
 | ------- |
 | [1828-queries-on-number-of-points-inside-a-circle](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/1828-queries-on-number-of-points-inside-a-circle) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
