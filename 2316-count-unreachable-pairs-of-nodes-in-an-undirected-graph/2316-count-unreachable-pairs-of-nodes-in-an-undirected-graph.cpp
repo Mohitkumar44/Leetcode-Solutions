@@ -39,7 +39,7 @@ public:
         int tn = n;
         long long res = 0;
 
-        for(auto ele : mp) {
+        for(auto& ele : mp) {
             tn -= ele.second.size();
             res += ele.second.size() * tn;
         }
