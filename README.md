@@ -36,6 +36,7 @@
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [3556-sum-of-largest-prime-substrings](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/3556-sum-of-largest-prime-substrings) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/3863-minimum-operations-to-sort-a-string) |
+| [3894-traffic-signal-color](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/3894-traffic-signal-color) |
 | [3983-subsequence-after-one-replacement](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/3983-subsequence-after-one-replacement) |
 ## Dynamic Programming
 |  |
@@ -204,6 +205,7 @@
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/3723-maximize-sum-of-squares-of-digits) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/3876-construct-uniform-parity-array-ii) |
+| [3894-traffic-signal-color](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/3894-traffic-signal-color) |
 ## Hash Table
 |  |
 | ------- |
@@ -291,6 +293,7 @@
 | ------- |
 | [2295-replace-elements-in-an-array](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/2295-replace-elements-in-an-array) |
 | [3360-stone-removal-game](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/3360-stone-removal-game) |
+| [3894-traffic-signal-color](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/3894-traffic-signal-color) |
 ## Depth-First Search
 |  |
 | ------- |
