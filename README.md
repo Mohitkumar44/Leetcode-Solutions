@@ -307,6 +307,7 @@
 | [0947-most-stones-removed-with-same-row-or-column](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/0947-most-stones-removed-with-same-row-or-column) |
 | [1034-coloring-a-border](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/1034-coloring-a-border) |
 | [1992-find-all-groups-of-farmland](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/1992-find-all-groups-of-farmland) |
+| [2316-count-unreachable-pairs-of-nodes-in-an-undirected-graph](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/2316-count-unreachable-pairs-of-nodes-in-an-undirected-graph) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -321,6 +322,7 @@
 | [0994-rotting-oranges](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/0994-rotting-oranges) |
 | [1034-coloring-a-border](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/1034-coloring-a-border) |
 | [1992-find-all-groups-of-farmland](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/1992-find-all-groups-of-farmland) |
+| [2316-count-unreachable-pairs-of-nodes-in-an-undirected-graph](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/2316-count-unreachable-pairs-of-nodes-in-an-undirected-graph) |
 ## Graph Theory
 |  |
 | ------- |
@@ -329,12 +331,14 @@
 | [0841-keys-and-rooms](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/0841-keys-and-rooms) |
 | [0947-most-stones-removed-with-same-row-or-column](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/0947-most-stones-removed-with-same-row-or-column) |
 | [1791-find-center-of-star-graph](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/1791-find-center-of-star-graph) |
+| [2316-count-unreachable-pairs-of-nodes-in-an-undirected-graph](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/2316-count-unreachable-pairs-of-nodes-in-an-undirected-graph) |
 ## Union-Find
 |  |
 | ------- |
 | [0130-surrounded-regions](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/0200-number-of-islands) |
 | [0947-most-stones-removed-with-same-row-or-column](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/0947-most-stones-removed-with-same-row-or-column) |
+| [2316-count-unreachable-pairs-of-nodes-in-an-undirected-graph](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/2316-count-unreachable-pairs-of-nodes-in-an-undirected-graph) |
 ## Monotonic Stack
 |  |
 | ------- |
