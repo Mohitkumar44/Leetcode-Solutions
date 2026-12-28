@@ -89,6 +89,7 @@
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/1352-product-of-the-last-k-numbers) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/1385-find-the-distance-value-between-two-arrays) |
+| [1559-detect-cycles-in-2d-grid](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/1559-detect-cycles-in-2d-grid) |
 | [1769-minimum-number-of-operations-to-move-all-balls-to-each-box](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/1769-minimum-number-of-operations-to-move-all-balls-to-each-box) |
 | [1828-queries-on-number-of-points-inside-a-circle](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/1828-queries-on-number-of-points-inside-a-circle) |
 | [1992-find-all-groups-of-farmland](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/1992-find-all-groups-of-farmland) |
@@ -247,6 +248,7 @@
 | [0741-cherry-pickup](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/0741-cherry-pickup) |
 | [0994-rotting-oranges](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/0994-rotting-oranges) |
 | [1034-coloring-a-border](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/1034-coloring-a-border) |
+| [1559-detect-cycles-in-2d-grid](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/1559-detect-cycles-in-2d-grid) |
 | [1992-find-all-groups-of-farmland](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/1992-find-all-groups-of-farmland) |
 | [3665-twisted-mirror-path-count](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/3665-twisted-mirror-path-count) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/3882-minimum-xor-path-in-a-grid) |
@@ -306,6 +308,7 @@
 | [0841-keys-and-rooms](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/0841-keys-and-rooms) |
 | [0947-most-stones-removed-with-same-row-or-column](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/0947-most-stones-removed-with-same-row-or-column) |
 | [1034-coloring-a-border](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/1034-coloring-a-border) |
+| [1559-detect-cycles-in-2d-grid](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/1559-detect-cycles-in-2d-grid) |
 | [1992-find-all-groups-of-farmland](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/1992-find-all-groups-of-farmland) |
 | [2316-count-unreachable-pairs-of-nodes-in-an-undirected-graph](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/2316-count-unreachable-pairs-of-nodes-in-an-undirected-graph) |
 ## Breadth-First Search
@@ -321,6 +324,7 @@
 | [0841-keys-and-rooms](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/0841-keys-and-rooms) |
 | [0994-rotting-oranges](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/0994-rotting-oranges) |
 | [1034-coloring-a-border](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/1034-coloring-a-border) |
+| [1559-detect-cycles-in-2d-grid](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/1559-detect-cycles-in-2d-grid) |
 | [1992-find-all-groups-of-farmland](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/1992-find-all-groups-of-farmland) |
 | [2316-count-unreachable-pairs-of-nodes-in-an-undirected-graph](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/2316-count-unreachable-pairs-of-nodes-in-an-undirected-graph) |
 ## Graph Theory
@@ -338,6 +342,7 @@
 | [0130-surrounded-regions](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/0200-number-of-islands) |
 | [0947-most-stones-removed-with-same-row-or-column](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/0947-most-stones-removed-with-same-row-or-column) |
+| [1559-detect-cycles-in-2d-grid](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/1559-detect-cycles-in-2d-grid) |
 | [2316-count-unreachable-pairs-of-nodes-in-an-undirected-graph](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/2316-count-unreachable-pairs-of-nodes-in-an-undirected-graph) |
 ## Monotonic Stack
 |  |
