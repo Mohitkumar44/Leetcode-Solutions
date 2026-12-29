@@ -56,6 +56,7 @@
 | [0741-cherry-pickup](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/0741-cherry-pickup) |
 | [1092-shortest-common-supersequence](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/1092-shortest-common-supersequence) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3665-twisted-mirror-path-count](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/3665-twisted-mirror-path-count) |
 | [3693-climbing-stairs-ii](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/3693-climbing-stairs-ii) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
@@ -104,6 +105,7 @@
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
 | [3364-minimum-positive-sum-subarray](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/3364-minimum-positive-sum-subarray) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/3644-maximum-k-to-sort-a-permutation) |
 | [3665-twisted-mirror-path-count](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/3665-twisted-mirror-path-count) |
@@ -236,6 +238,7 @@
 |  |
 | ------- |
 | [2680-maximum-or](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/2680-maximum-or) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/3644-maximum-k-to-sort-a-permutation) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/3882-minimum-xor-path-in-a-grid) |
 ## Matrix
@@ -338,6 +341,7 @@
 | [0947-most-stones-removed-with-same-row-or-column](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/0947-most-stones-removed-with-same-row-or-column) |
 | [1791-find-center-of-star-graph](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/1791-find-center-of-star-graph) |
 | [2316-count-unreachable-pairs-of-nodes-in-an-undirected-graph](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/2316-count-unreachable-pairs-of-nodes-in-an-undirected-graph) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Union-Find
 |  |
 | ------- |
@@ -355,6 +359,7 @@
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/0207-course-schedule) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Directed Acyclic Graph
 |  |
 | ------- |
@@ -371,4 +376,8 @@
 |  |
 | ------- |
 | [0947-most-stones-removed-with-same-row-or-column](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/0947-most-stones-removed-with-same-row-or-column) |
+## Bitmask
+|  |
+| ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Mohitkumar44/Leetcode-Solutions/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 <!---LeetCode Topics End-->
